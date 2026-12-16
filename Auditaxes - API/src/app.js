@@ -25,7 +25,7 @@ function authenticate(request, response, next) {
 export function createApp() {
   const app = express();
   app.disable("x-powered-by");
-  const localOrigins = new Set([config.editorOrigin, ...[5173, 4321, 4322, 4323].flatMap(port => [`http://localhost:${port}`, `http://127.0.0.1:${port}`])]);
+  const localOrigins = new Set([config.editorOrigin, ...[5173, 4321, 4322, 4323, 4324].flatMap(port => [`http://localhost:${port}`, `http://127.0.0.1:${port}`])]);
   app.use(cors({ origin: (origin, done) => done(null, !origin || localOrigins.has(origin)), methods: ["GET", "POST", "PUT", "DELETE"], allowedHeaders: ["Content-Type", "Authorization"] }));
   app.use(express.json({ limit: "7mb" }));
 

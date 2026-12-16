@@ -8,6 +8,7 @@ const services = [
   { name: "GLOBAL", color: "\x1b[36m", directory: "Auditaxes - Sitio", command: "pnpm exec vinext start --hostname 127.0.0.1 --port 4321", url: "http://localhost:4321" },
   { name: "MEXICO", color: "\x1b[34m", directory: "Auditaxes - Sitio", command: "pnpm exec vinext start --hostname 127.0.0.1 --port 4322", url: "http://localhost:4322" },
   { name: "SALVADOR", color: "\x1b[35m", directory: "Auditaxes - Sitio", command: "pnpm exec vinext start --hostname 127.0.0.1 --port 4323", url: "http://localhost:4323" },
+  { name: "HONDURAS", color: "\x1b[32m", directory: "Auditaxes - Sitio", command: "pnpm exec vinext start --hostname 127.0.0.1 --port 4324", url: "http://localhost:4324" },
   { name: "API", color: "\x1b[33m", directory: "Auditaxes - API", command: "pnpm dev", url: "http://localhost:4100/api/health" },
   { name: "EDITOR", color: "\x1b[32m", directory: "Auditaxes - Editor", command: "pnpm dev", url: "http://localhost:5173" },
 ];

@@ -57,7 +57,7 @@ if errorlevel 1 (
 )
 
 call :status "ETAPA 4/6 - Comprobando que los puertos esten libres"
-for %%P in (4321 4322 4323) do (
+for %%P in (4321 4322 4323 4324) do (
   call :port_open %%P
   if not errorlevel 1 (
     echo El puerto %%P pertenece a este proceso:
@@ -67,18 +67,21 @@ for %%P in (4321 4322 4323) do (
   )
 )
 
-call :status "ETAPA 5/6 - Iniciando Global, Mexico y El Salvador"
-del /q "%LOG_DIR%\global-4321.log" "%LOG_DIR%\mexico-4322.log" "%LOG_DIR%\elsalvador-4323.log" >nul 2>&1
+call :status "ETAPA 5/6 - Iniciando Global, Mexico, El Salvador y Honduras"
+del /q "%LOG_DIR%\global-4321.log" "%LOG_DIR%\mexico-4322.log" "%LOG_DIR%\elsalvador-4323.log" "%LOG_DIR%\honduras-4324.log" >nul 2>&1
 start "AUDITAXES Global" /b cmd /d /c ""%~f0" service global 4321"
 start "AUDITAXES Mexico" /b cmd /d /c ""%~f0" service mexico 4322"
 start "AUDITAXES El Salvador" /b cmd /d /c ""%~f0" service elsalvador 4323"
+start "AUDITAXES Honduras" /b cmd /d /c ""%~f0" service honduras 4324"
 
-call :status "ETAPA 6/6 - Esperando respuesta de los tres servicios (maximo 45 segundos)"
+call :status "ETAPA 6/6 - Esperando respuesta de los cuatro servicios (maximo 45 segundos)"
 call :wait_port 4321 global-4321.log
 if errorlevel 1 exit /b 1
 call :wait_port 4322 mexico-4322.log
 if errorlevel 1 exit /b 1
 call :wait_port 4323 elsalvador-4323.log
+if errorlevel 1 exit /b 1
+call :wait_port 4324 honduras-4324.log
 if errorlevel 1 exit /b 1
 
 echo.
@@ -86,6 +89,7 @@ call :status "AUDITAXES ESTA LISTO"
 echo   auditaxes.suitmx.com            -^> http://localhost:4321
 echo   mexico-auditaxes.suitmx.com     -^> http://localhost:4322
 echo   elsalvador-auditaxes.suitmx.com -^> http://localhost:4323
+echo   Honduras -^> http://localhost:4324/honduras
 echo.
 echo Los registros quedaron en: "%LOG_DIR%"
 echo Conserva esta ventana abierta. Presiona una tecla solo para cerrarla.

@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 2,
+  "id": "honduras",
+  "slug": "honduras",
+  "enabled": true,
+  "name": {
+    "es": "Honduras",
+    "en": "Honduras",
+    "pt": "Honduras",
+    "fr": "Honduras"
+  },
+  "metadata": {
+    "title": {
+      "es": "Auditaxes Honduras",
+      "en": "Auditaxes Honduras",
+      "pt": "Auditaxes Honduras",
+      "fr": "Auditaxes Honduras"
+    },
+    "description": {
+      "es": "Acompañamos a empresas nacionales e internacionales con servicios de auditoría, impuestos, precios de transferencia, consultoría y outsourcing.",
+      "en": "We support Honduran and international companies with audit, tax, transfer pricing, consulting and outsourcing services.",
+      "pt": "Apoiamos empresas hondurenhas e internacionais com serviços de auditoria, tributação, preços de transferência, consultoria e terceirização.",
+      "fr": "Nous accompagnons les entreprises honduriennes et internationales en audit, fiscalité, prix de transfert, conseil et externalisation."
+    }
+  },
+  "navigation": [
+    {
+      "id": "nav-firma",
+      "sectionId": "firma",
+      "label": {
+        "es": "La firma",
+        "en": "The firm",
+        "pt": "A firma",
+        "fr": "Le cabinet"
+      }
+    },
+    {
+      "id": "nav-capacidades",
+      "sectionId": "capacidades",
+      "label": {
+        "es": "Servicios",
+        "en": "Services",
+        "pt": "Serviços",
+        "fr": "Services"
+      }
+    },
+    {
+      "id": "nav-metodo",
+      "sectionId": "metodo",
+      "label": {
+        "es": "Metodología",
+        "en": "Our approach",
+        "pt": "Metodologia",
+        "fr": "Méthodologie"
+      }
+    },
+    {
+      "id": "nav-experiencia",
+      "sectionId": "experiencia",
+      "label": {
+        "es": "Sectores",
+        "en": "Industries",
+        "pt": "Setores",
+        "fr": "Secteurs"
+      }
+    },
+    {
+      "id": "nav-equipo",
+      "sectionId": "equipo",
+      "label": {
+        "es": "Equipo",
+        "en": "Team",
+        "pt": "Equipe",
+        "fr": "Équipe"
+      }
+    },
+    {
+      "id": "nav-contacto",
+      "sectionId": "contacto",
+      "label": {
+        "es": "Contacto",
+        "en": "Contact",
+        "pt": "Contato",
+        "fr": "Contact"
+      }
+    }
+  ],
+  "sections": {
+    "hero": {
+      "enabled": true,
+      "eyebrow": {
+        "es": "Honduras",
+        "en": "Honduras",
+        "pt": "Honduras",
+        "fr": "Honduras"
+      },
+      "title": {
+        "es": "Auditoría y asesoría en Honduras",
+        "en": "Audit and advisory in Honduras",
+        "pt": "Auditoria e assessoria em Honduras",
+        "fr": "Audit et conseil au Honduras"
+      },
+      "body": {
+        "es": "Acompañamos a empresas nacionales e internacionales con servicios de auditoría, impuestos, precios de transferencia, consultoría y outsourcing.",
+        "en": "We support Honduran and international companies with audit, tax, transfer pricing, consulting and outsourcing services.",
+        "pt": "Apoiamos empresas hondurenhas e internacionais com serviços de auditoria, tributação, preços de transferência, consultoria e terceirização.",
+        "fr": "Nous accompagnons les entreprises honduriennes et internationales en audit, fiscalité, prix de transfert, conseil et externalisation."
+      },
+      "image": {
+        "src": "/images/honduras-san-pedro-sula.jpg",
+        "alt": {
+          "es": "Panorámica de San Pedro Sula desde El Merendón",
+          "en": "Panoramic view of San Pedro Sula from El Merendón",
+          "pt": "Vista panorâmica de San Pedro Sula a partir de El Merendón",
+          "fr": "Vue panoramique de San Pedro Sula depuis El Merendón"
+        },
+        "credit": {
+          "name": "San Pedro Sula",
+          "author": "Gervaldez",
+          "source": "https://commons.wikimedia.org/wiki/File:Panoramica_general_sps_05.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "licenseName": "CC BY-SA 4.0"
+        }
+      },
+      "action": {
+        "label": {
+          "es": "Hilsye Sierra",
+          "en": "Hilsye Sierra",
+          "pt": "Hilsye Sierra",
+          "fr": "Hilsye Sierra"
+        },
+        "href": "mailto:hsierra@hn.auditaxes.com"
+      }
+    },
+    "firm": {
+      "enabled": true,
+      "eyebrow": {
+        "es": "AUDITAXES HONDURAS",
+        "en": "AUDITAXES HONDURAS",
+        "pt": "AUDITAXES HONDURAS",
+        "fr": "AUDITAXES HONDURAS"
+      },
+      "title": {
+        "es": "La firma en Honduras",
+        "en": "The firm in Honduras",
+        "pt": "A firma em Honduras",
+        "fr": "Le cabinet au Honduras"
+      },
+      "body": {
+        "es": "Audi & Tax Services, S. de R.L. fue constituida el 29 de julio de 2022 por Hilsye Sierra y Edwin Perdomo. Desde 2022 formamos parte de Auditaxes International. Combinamos el conocimiento del mercado hondureño con la experiencia de un equipo que ha trabajado en firmas Big Four y empresas de la región.",
+        "en": "Hilsye Sierra and Edwin Perdomo founded Audi & Tax Services, S. de R.L. on July 29, 2022. We have been part of Auditaxes International since 2022. We combine knowledge of the Honduran market with experience at Big Four firms and companies across the region.",
+        "pt": "Hilsye Sierra e Edwin Perdomo fundaram a Audi & Tax Services, S. de R.L. em 29 de julho de 2022. Desde 2022, fazemos parte da Auditaxes International. Aliamos o conhecimento do mercado hondurenho à experiência em firmas Big Four e empresas da região.",
+        "fr": "Hilsye Sierra et Edwin Perdomo ont fondé Audi & Tax Services, S. de R.L. le 29 juillet 2022. Nous faisons partie d’Auditaxes International depuis 2022. Nous associons notre connaissance du marché hondurien à l’expérience acquise au sein de cabinets du Big Four et d’entreprises de la région."
+      },
+      "image": {
+        "src": "/images/honduras-lago-yojoa.jpg",
+        "alt": {
+          "es": "Panorámica del lago de Yojoa, Honduras",
+          "en": "Panoramic view of Lake Yojoa, Honduras",
+          "pt": "Vista panorâmica do lago de Yojoa, Honduras",
+          "fr": "Vue panoramique du lac de Yojoa, au Honduras"
+        },
+        "credit": {
+          "name": "Lago de Yojoa",
+          "author": "Marthware",
+          "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_Lago_de_Yojoa.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "licenseName": "CC BY-SA 3.0"
+        }
+      }
+    },
+    "practices": {
+      "enabled": true,
+      "eyebrow": {
+        "es": "SERVICIOS",
+        "en": "SERVICES",
+        "pt": "SERVIÇOS",
+        "fr": "SERVICES"
+      },
+      "title": {
+        "es": "Especialidades",
+        "en": "Areas of expertise",
+        "pt": "Especialidades",
+        "fr": "Domaines d’expertise"
+      },
+      "items": [
+        {
+          "id": "practice-1",
+          "title": {
+            "es": "Auditoría",
+            "en": "Audit",
+            "pt": "Auditoria",
+            "fr": "Audit"
+          },
+          "body": {
+            "es": "Auditorías financieras, internas, externas, forenses y de cumplimiento.",
+            "en": "Financial, internal, external, forensic and compliance audits.",
+            "pt": "Auditorias financeiras, internas, externas, forenses e de conformidade.",
+            "fr": "Audits financiers, internes, externes, d’investigation et de conformité."
+          }
+        },
+        {
+          "id": "practice-2",
+          "title": {
+            "es": "Impuestos",
+            "en": "Tax",
+            "pt": "Tributação",
+            "fr": "Fiscalité"
+          },
+          "body": {
+            "es": "Asesoría fiscal, tributación y precios de transferencia.",
+            "en": "Tax advisory, taxation and transfer pricing.",
+            "pt": "Assessoria fiscal, tributação e preços de transferência.",
+            "fr": "Conseil fiscal, imposition et prix de transfert."
+          }
+        },
+        {
+          "id": "practice-3",
+          "title": {
+            "es": "Consultoría",
+            "en": "Consulting",
+            "pt": "Consultoria",
+            "fr": "Conseil"
+          },
+          "body": {
+            "es": "Consultoría financiera, administrativa y empresarial.",
+            "en": "Financial, management and business consulting.",
+            "pt": "Consultoria financeira, administrativa e empresarial.",
+            "fr": "Conseil financier, administratif et en gestion d’entreprise."
+          }
+        },
+        {
+          "id": "practice-4",
+          "title": {
+            "es": "Gestión institucional",
+            "en": "Institutional management",
+            "pt": "Gestão institucional",
+            "fr": "Gestion institutionnelle"
+          },
+          "body": {
+            "es": "Control interno, gestión de riesgos y procesos.",
+            "en": "Internal control, risk management and processes.",
+            "pt": "Controle interno, gestão de riscos e processos.",
+            "fr": "Contrôle interne, gestion des risques et processus."
+          }
+        },
+        {
+          "id": "practice-5",
+          "title": {
+            "es": "Servicios corporativos",
+            "en": "Corporate services",
+            "pt": "Serviços corporativos",
+            "fr": "Services aux entreprises"
+          },
+          "body": {
+            "es": "Asesoría societaria, contractual y organizacional.",
+            "en": "Advice on company law, contracts and organizational matters.",
+            "pt": "Assessoria societária, contratual e organizacional.",
+            "fr": "Conseil en droit des sociétés, contrats et organisation."
+          }
+        },
+        {
+          "id": "practice-6",
+          "title": {
+            "es": "Servicios especiales",
+            "en": "Specialized services",
+            "pt": "Serviços especializados",
+            "fr": "Services spécialisés"
+          },
+          "body": {
+            "es": "Peritajes, debida diligencia y estudios especializados.",
+            "en": "Expert assessments, due diligence and specialized studies.",
+            "pt": "Perícias, due diligence e estudos especializados.",
+            "fr": "Expertises, audits préalables et études spécialisées."
+          }
+        },
+        {
+          "id": "practice-7",
+          "title": {
+            "es": "Servicios contables",
+            "en": "Accounting services",
+            "pt": "Serviços contábeis",
+            "fr": "Services comptables"
+          },
+          "body": {
+            "es": "Outsourcing contable, NIIF y preparación de estados financieros.",
+            "en": "Accounting outsourcing, IFRS and financial statement preparation.",
+            "pt": "Terceirização contábil, IFRS e elaboração de demonstrações financeiras.",
+            "fr": "Externalisation comptable, normes IFRS et préparation des états financiers."
+          }
+        },
+        {
+          "id": "practice-8",
+          "title": {
+            "es": "Otros servicios",
+            "en": "Other services",
+            "pt": "Outros serviços",
+            "fr": "Autres services"
+          },
+          "body": {
+            "es": "Trabajos a la medida según las necesidades del cliente y el alcance de las autorizaciones de la firma.",
+            "en": "Tailored engagements based on client needs and the scope of the firm’s authorizations.",
+            "pt": "Trabalhos sob medida conforme as necessidades do cliente e o alcance das autorizações da firma.",
+            "fr": "Missions sur mesure selon les besoins du client et le périmètre des autorisations du cabinet."
+          }
+        }
+      ],
+      "image": {
+        "src": "/images/finance.jpg",
+        "alt": {
+          "es": "Documentos contables y calculadora sobre un escritorio",
+          "en": "Accounting documents and a calculator on a desk",
+          "pt": "Documentos contábeis e uma calculadora sobre uma mesa",
+          "fr": "Documents comptables et calculatrice sur un bureau"
+        }
+      }
+    },
+    "method": {
+      "enabled": true,
+      "eyebrow": {
+        "es": "METODOLOGÍA",
+        "en": "METHODOLOGY",
+        "pt": "METODOLOGIA",
+        "fr": "MÉTHODOLOGIE"
+      },
+      "title": {
+        "es": "Cómo trabajamos",
+        "en": "How we work",
+        "pt": "Como trabalhamos",
+        "fr": "Notre démarche"
+      },
+      "intro": {
+        "es": "El proceso se adapta al tipo de servicio y al alcance del encargo.",
+        "en": "We tailor our process to the service and scope of each engagement.",
+        "pt": "Adaptamos o processo ao serviço e ao escopo de cada trabalho.",
+        "fr": "Nous adaptons notre démarche au service et au périmètre de chaque mission."
+      },
+      "phaseLabel": {
+        "es": "Proceso",
+        "en": "Process",
+        "pt": "Processo",
+        "fr": "Processus"
+      },
+      "steps": [
+        {
+          "id": "method-1",
+          "title": {
+            "es": "Auditoría financiera",
+            "en": "Financial audit",
+            "pt": "Auditoria financeira",
+            "fr": "Audit financier"
+          },
+          "body": {
+            "es": "Conocimiento del negocio, planificación, evaluación de controles, ejecución y entrega del informe final.",
+            "en": "Understand the business, plan the audit, assess controls, perform audit procedures and deliver the final report.",
+            "pt": "Conhecer o negócio, planejar, avaliar controles, executar a auditoria e entregar o relatório final.",
+            "fr": "Comprendre l’activité, planifier l’audit, évaluer les contrôles, réaliser les travaux et remettre le rapport final."
+          }
+        },
+        {
+          "id": "method-2",
+          "title": {
+            "es": "Auditoría de cumplimiento",
+            "en": "Compliance audit",
+            "pt": "Auditoria de conformidade",
+            "fr": "Audit de conformité"
+          },
+          "body": {
+            "es": "Planeación, recopilación de evidencia, evaluación de hallazgos e informe de resultados.",
+            "en": "Plan the audit, gather evidence, assess findings and report the results.",
+            "pt": "Planejar a auditoria, coletar evidências, avaliar os achados e apresentar os resultados.",
+            "fr": "Planifier l’audit, recueillir les éléments probants, évaluer les constats et présenter les résultats."
+          }
+        },
+        {
+          "id": "method-3",
+          "title": {
+            "es": "Consultoría empresarial y financiera",
+            "en": "Business and financial consulting",
+            "pt": "Consultoria empresarial e financeira",
+            "fr": "Conseil aux entreprises et conseil financier"
+          },
+          "body": {
+            "es": "Diagnóstico, identificación de oportunidades, implementación, acompañamiento y evaluación de resultados.",
+            "en": "Assess the situation, identify opportunities, implement solutions, support the client and evaluate results.",
+            "pt": "Realizar o diagnóstico, identificar oportunidades, implementar soluções, acompanhar o cliente e avaliar os resultados.",
+            "fr": "Établir un diagnostic, repérer les possibilités d’amélioration, mettre en œuvre des solutions, accompagner le client et évaluer les résultats."
+          }
+        },
+        {
+          "id": "method-4",
+          "title": {
+            "es": "Asesoría fiscal y tributaria",
+            "en": "Tax advisory",
+            "pt": "Assessoria fiscal e tributária",
+            "fr": "Conseil fiscal"
+          },
+          "body": {
+            "es": "Diagnóstico, revisión documental, evaluación de cumplimiento y contingencias, recomendaciones e informe tributario.",
+            "en": "Assess the situation, review records, evaluate compliance and tax exposures, and provide recommendations and a tax report.",
+            "pt": "Realizar o diagnóstico, revisar documentos, avaliar conformidade e contingências fiscais, recomendar medidas e entregar o relatório tributário.",
+            "fr": "Établir un diagnostic, examiner les documents, évaluer la conformité et les risques fiscaux, formuler des recommandations et remettre un rapport fiscal."
+          }
+        },
+        {
+          "id": "method-5",
+          "title": {
+            "es": "Precios de transferencia",
+            "en": "Transfer pricing",
+            "pt": "Preços de transferência",
+            "fr": "Prix de transfert"
+          },
+          "body": {
+            "es": "Diagnóstico de operaciones con partes relacionadas, recopilación de información, análisis funcional y de comparabilidad, aplicación del método, análisis económico y estudio final.",
+            "en": "Assess related-party transactions, gather information, perform functional and comparability analyses, apply the method, analyze the economics and deliver the final study.",
+            "pt": "Diagnosticar operações com partes relacionadas, coletar informações, realizar análises funcional e de comparabilidade, aplicar o método, analisar os aspectos econômicos e entregar o estudo final.",
+            "fr": "Examiner les transactions entre parties liées, recueillir les informations, réaliser les analyses fonctionnelle et de comparabilité, appliquer la méthode, effectuer l’analyse économique et remettre l’étude finale."
+          }
+        },
+        {
+          "id": "method-6",
+          "title": {
+            "es": "Auditoría interna",
+            "en": "Internal audit",
+            "pt": "Auditoria interna",
+            "fr": "Audit interne"
+          },
+          "body": {
+            "es": "Diagnóstico, identificación de riesgos, planificación, evaluación, pruebas, comunicación y seguimiento.",
+            "en": "Assess the situation, identify risks, plan the work, evaluate and test controls, communicate findings and follow up.",
+            "pt": "Realizar o diagnóstico, identificar riscos, planejar o trabalho, avaliar e testar controles, comunicar os resultados e fazer o acompanhamento.",
+            "fr": "Établir un diagnostic, identifier les risques, planifier les travaux, évaluer et tester les contrôles, communiquer les résultats et assurer le suivi."
+          }
+        },
+        {
+          "id": "method-7",
+          "title": {
+            "es": "Servicios contables",
+            "en": "Accounting services",
+            "pt": "Serviços contábeis",
+            "fr": "Services comptables"
+          },
+          "body": {
+            "es": "Levantamiento de información, documentación, registros, conciliación, elaboración de estados financieros, revisión y entrega.",
+            "en": "Gather and document information, post entries, reconcile accounts, prepare statements, review and deliver.",
+            "pt": "Coletar e documentar informações, efetuar lançamentos, reconciliar contas, elaborar demonstrações, revisar e entregar.",
+            "fr": "Collecter et documenter les informations, enregistrer les écritures, rapprocher les comptes, préparer les états financiers, les vérifier et les remettre."
+          }
+        },
+        {
+          "id": "method-8",
+          "title": {
+            "es": "Otros servicios",
+            "en": "Other services",
+            "pt": "Outros serviços",
+            "fr": "Autres services"
+          },
+          "body": {
+            "es": "Servicios legales y corporativos, formación profesional, servicios para ONG y organismos internacionales, y peritajes.",
+            "en": "Legal and corporate services, professional training, services for NGOs and international organizations, and expert assessments.",
+            "pt": "Serviços jurídicos e corporativos, formação profissional, serviços para ONGs e organizações internacionais e perícias.",
+            "fr": "Services juridiques et aux entreprises, formation professionnelle, services aux ONG et aux organisations internationales, et expertises."
+          }
+        }
+      ]
+    },
+    "industries": {
+      "enabled": true,
+      "eyebrow": {
+        "es": "SECTORES",
+        "en": "INDUSTRIES",
+        "pt": "SETORES",
+        "fr": "SECTEURS"
+      },
+      "title": {
+        "es": "Experiencia sectorial",
+        "en": "Industry experience",
+        "pt": "Experiência setorial",
+        "fr": "Expérience sectorielle"
+      },
+      "actionLabel": {
+        "es": "",
+        "en": "",
+        "pt": "",
+        "fr": ""
+      },
+      "items": [
+        {
+          "id": "industry-1",
+          "title": {
+            "es": "Comercio",
+            "en": "Commerce",
+            "pt": "Comércio",
+            "fr": "Commerce"
+          },
+          "body": {
+            "es": "Auditoría de ciclos de ventas, conciliación, prevención de pérdidas y cumplimiento tributario.",
+            "en": "Sales cycle audits, reconciliation, loss prevention and tax compliance.",
+            "pt": "Auditoria de ciclos de vendas, conciliação, prevenção de perdas e conformidade fiscal.",
+            "fr": "Audit des cycles de vente, rapprochements, prévention des pertes et conformité fiscale."
+          }
+        },
+        {
+          "id": "industry-2",
+          "title": {
+            "es": "Manufactura",
+            "en": "Manufacturing",
+            "pt": "Manufatura",
+            "fr": "Production manufacturière"
+          },
+          "body": {
+            "es": "Costos de producción, valuación y toma física de inventarios, control de mermas y eficiencia de la cadena de suministro.",
+            "en": "Production costs, inventory valuation and physical counts, waste control and supply chain efficiency.",
+            "pt": "Custos de produção, avaliação e contagem física de estoques, controle de perdas e eficiência da cadeia de suprimentos.",
+            "fr": "Coûts de production, valorisation et inventaires physiques des stocks, maîtrise des pertes et efficacité de la chaîne d’approvisionnement."
+          }
+        },
+        {
+          "id": "industry-3",
+          "title": {
+            "es": "Industria",
+            "en": "Industry",
+            "pt": "Indústria",
+            "fr": "Industrie"
+          },
+          "body": {
+            "es": "Proyectos de infraestructura e inversión, activos fijos, depreciaciones y cumplimiento tributario.",
+            "en": "Infrastructure and investment projects, fixed assets, depreciation and tax compliance.",
+            "pt": "Projetos de infraestrutura e investimento, ativos imobilizados, depreciação e conformidade fiscal.",
+            "fr": "Projets d’infrastructure et d’investissement, immobilisations, amortissements et conformité fiscale."
+          }
+        },
+        {
+          "id": "industry-4",
+          "title": {
+            "es": "Servicios",
+            "en": "Services",
+            "pt": "Serviços",
+            "fr": "Services"
+          },
+          "body": {
+            "es": "Análisis de rentabilidad por proyecto.",
+            "en": "Project profitability analysis.",
+            "pt": "Análise da rentabilidade por projeto.",
+            "fr": "Analyse de la rentabilité par projet."
+          }
+        },
+        {
+          "id": "industry-5",
+          "title": {
+            "es": "Otros sectores",
+            "en": "Other sectors",
+            "pt": "Outros setores",
+            "fr": "Autres secteurs"
+          },
+          "body": {
+            "es": "Auditorías a la medida, diagnósticos y auditorías de cumplimiento.",
+            "en": "Tailored audits, assessments and compliance audits.",
+            "pt": "Auditorias sob medida, diagnósticos e auditorias de conformidade.",
+            "fr": "Audits sur mesure, diagnostics et audits de conformité."
+          }
+        }
+      ]
+    },
+    "team": {
+      "enabled": true,
+      "eyebrow": {
+        "es": "NUESTRO EQUIPO",
+        "en": "OUR TEAM",
+        "pt": "NOSSA EQUIPE",
+        "fr": "NOTRE ÉQUIPE"
+      },
+      "title": {
+        "es": "Socios",
+        "en": "Partners",
+        "pt": "Sócios",
+        "fr": "Associés"
+      },
+      "intro": {
+        "es": "Conozca a los socios fundadores de la firma.",
+        "en": "Meet the firm’s founding partners.",
+        "pt": "Conheça os sócios fundadores da firma.",
+        "fr": "Découvrez les associés fondateurs du cabinet."
+      },
+      "stats": [],
+      "people": [
+        {
+          "id": "hilsye-sierra",
+          "name": "Hilsye Sierra",
+          "role": {
+            "es": "Socia directora",
+            "en": "Managing partner",
+            "pt": "Sócia-diretora",
+            "fr": "Associée gérante"
+          },
+          "bio": {
+            "es": "Cuenta con más de 30 años de experiencia en revisiones tributarias, recuperaciones fiscales, auditoría interna y externa, implementación de NIIF y debida diligencia. Es licenciada en Contaduría, está inscrita en el COHPUCP y es miembro fundador de la Cámara de Comercio Honduras–El Salvador.",
+            "en": "She has more than 30 years of experience in tax reviews, tax recovery, internal and external audit, IFRS implementation and due diligence. She holds a degree in accounting, is registered with COHPUCP and is a founding member of the Honduras–El Salvador Chamber of Commerce.",
+            "pt": "Tem mais de 30 anos de experiência em revisões tributárias, recuperação de tributos, auditoria interna e externa, implantação de IFRS e due diligence. É formada em Ciências Contábeis, está registrada no COHPUCP e é membro fundador da Câmara de Comércio Honduras–El Salvador.",
+            "fr": "Elle compte plus de 30 ans d’expérience en revues fiscales, récupération de créances fiscales, audit interne et externe, mise en œuvre des IFRS et audits préalables. Diplômée en comptabilité et inscrite au COHPUCP, elle est membre fondatrice de la Chambre de commerce Honduras–El Salvador."
+          }
+        },
+        {
+          "id": "edwin-perdomo",
+          "name": "Edwin Perdomo",
+          "role": {
+            "es": "Socio de consultoría e impuestos",
+            "en": "Consulting and tax partner",
+            "pt": "Sócio de consultoria e tributação",
+            "fr": "Associé en conseil et fiscalité"
+          },
+          "bio": {
+            "es": "Cuenta con más de 21 años de experiencia en firmas auditoras y empresas privadas, con enfoque en análisis financiero, contabilidad general y de costos, regulación fiscal, control interno, NIIF e implementación de SAP. Es licenciado en Contaduría, está inscrito en el COHPUCP y cuenta con certificación ISO 9001.",
+            "en": "He has more than 21 years of experience at audit firms and private companies, focusing on financial analysis, general and cost accounting, tax regulations, internal control, IFRS and SAP implementation. He holds a degree in accounting, is registered with COHPUCP and holds ISO 9001 certification.",
+            "pt": "Tem mais de 21 anos de experiência em firmas de auditoria e empresas privadas, com foco em análise financeira, contabilidade geral e de custos, legislação fiscal, controle interno, IFRS e implantação de SAP. É formado em Ciências Contábeis, está registrado no COHPUCP e possui certificação ISO 9001.",
+            "fr": "Il compte plus de 21 ans d’expérience en cabinet d’audit et en entreprise privée. Il intervient en analyse financière, comptabilité générale et analytique, réglementation fiscale, contrôle interne, normes IFRS et déploiement de SAP. Diplômé en comptabilité et inscrit au COHPUCP, il détient une certification ISO 9001."
+          }
+        }
+      ],
+      "image": {
+        "src": "/images/meeting.jpg",
+        "alt": {
+          "es": "Profesional trabajando con su portátil en una sala de reuniones",
+          "en": "Professional working on a laptop in a meeting room",
+          "pt": "Profissional trabalhando em um notebook em uma sala de reuniões",
+          "fr": "Professionnel travaillant sur un ordinateur portable dans une salle de réunion"
+        }
+      }
+    },
+    "news": {
+      "enabled": false,
+      "eyebrow": {
+        "es": "NOVEDADES",
+        "en": "NEWS",
+        "pt": "NOVIDADES",
+        "fr": "ACTUALITÉS"
+      },
+      "title": {
+        "es": "Últimas publicaciones.",
+        "en": "Latest publications.",
+        "pt": "Últimas publicações.",
+        "fr": "Dernières publications."
+      },
+      "actionLabel": {
+        "es": "Ver todas las publicaciones",
+        "en": "View all publications",
+        "pt": "Ver todas as publicações",
+        "fr": "Voir toutes les publications"
+      },
+      "items": []
+    },
+    "contact": {
+      "enabled": true,
+      "labels": {
+        "es": {
+          "label": "CONTACTO",
+          "title": "Contactar oficina local",
+          "intro": "Comuníquese con nuestra oficina en San Pedro Sula.",
+          "direct": "Contacto directo",
+          "email": "Correo",
+          "phone": "Teléfono",
+          "office": "Oficina",
+          "form": "Cuéntenos cómo podemos ayudarle",
+          "name": "Nombre",
+          "company": "Empresa",
+          "mail": "Correo electrónico",
+          "tel": "Teléfono",
+          "message": "Mensaje",
+          "send": "Preparar correo",
+          "follow": "Síganos"
+        },
+        "en": {
+          "label": "CONTACT",
+          "title": "Contact our office in Honduras",
+          "intro": "Get in touch with our office in San Pedro Sula.",
+          "direct": "Direct contact",
+          "email": "Email",
+          "phone": "Phone",
+          "office": "Office",
+          "form": "Tell us how we can help",
+          "name": "Name",
+          "company": "Company",
+          "mail": "Email address",
+          "tel": "Phone",
+          "message": "Message",
+          "send": "Prepare email",
+          "follow": "Follow us"
+        },
+        "pt": {
+          "label": "CONTATO",
+          "title": "Entre em contato com nosso escritório em Honduras",
+          "intro": "Entre em contato com nosso escritório em San Pedro Sula.",
+          "direct": "Contato direto",
+          "email": "E-mail",
+          "phone": "Telefone",
+          "office": "Escritório",
+          "form": "Conte-nos como podemos ajudar",
+          "name": "Nome",
+          "company": "Empresa",
+          "mail": "E-mail",
+          "tel": "Telefone",
+          "message": "Mensagem",
+          "send": "Preparar e-mail",
+          "follow": "Siga-nos"
+        },
+        "fr": {
+          "label": "CONTACT",
+          "title": "Contactez notre bureau au Honduras",
+          "intro": "Contactez notre bureau à San Pedro Sula.",
+          "direct": "Contact direct",
+          "email": "E-mail",
+          "phone": "Téléphone",
+          "office": "Bureau",
+          "form": "Dites-nous comment nous pouvons vous aider",
+          "name": "Nom",
+          "company": "Entreprise",
+          "mail": "Adresse e-mail",
+          "tel": "Téléphone",
+          "message": "Message",
+          "send": "Préparer l’e-mail",
+          "follow": "Suivez-nous"
+        }
+      },
+      "email": "hsierra@hn.auditaxes.com",
+      "phones": [
+        "+504 9811-1358",
+        "+504 9875-2357"
+      ],
+      "whatsapp": "+504 9811-1358",
+      "address": "Edificio Altia Business Park, nivel 11, Bulevar Almenta, San Pedro Sula, Cortés, Honduras",
+      "mapsQuery": "Altia Business Park, San Pedro Sula, Cortés, Honduras",
+      "social": {
+        "instagram": "https://www.instagram.com/auditaxhonduras?dmpr=YnFxOGxvNGNxNDNu"
+      }
+    },
+    "footer": {
+      "enabled": true,
+      "contactEmail": "hsierra@hn.auditaxes.com",
+      "contactPhone": "+504 9811-1358",
+      "links": [
+        {
+          "siteId": "global"
+        },
+        {
+          "siteId": "mexico"
+        },
+        {
+          "siteId": "salvador"
+        },
+        {
+          "siteId": "honduras"
+        }
+      ]
+    }
+  },
+  "sectionOrder": [
+    "hero",
+    "firm",
+    "practices",
+    "method",
+    "industries",
+    "team",
+    "news",
+    "contact",
+    "footer"
+  ]
+}

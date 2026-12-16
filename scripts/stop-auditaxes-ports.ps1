@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path $PSScriptRoot -Parent
 $siteRoot = Join-Path $repoRoot 'Auditaxes - Sitio'
 $editorRoot = Join-Path $repoRoot 'Auditaxes - Editor'
-$ports = @(4100, 4321, 4322, 4323, 5173)
+$ports = @(4100, 4321, 4322, 4323, 4324, 5173)
 
 function Get-AuditaxesListeners {
     Get-NetTCPConnection -State Listen | Where-Object {

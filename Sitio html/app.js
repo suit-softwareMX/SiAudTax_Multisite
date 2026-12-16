@@ -9,6 +9,7 @@
   const localeByName = { English: "en", Español: "es", Português: "pt", Français: "fr" };
   const navIds = {
     global: ["consorcio", "servicios", "industrias", "red", "perspectivas", "contacto", "novedades"],
+    honduras: ["firma", "capacidades", "metodo", "experiencia", "equipo", "contacto"],
     mexico: ["firma", "metodo", "capacidades", "experiencia", "equipo", "contacto", "novedades"],
     "el-salvador": ["firma", "metodo", "capacidades", "experiencia", "equipo", "contacto", "novedades"]
   };
@@ -176,7 +177,9 @@
   const pageUrl = (slug, lang = locale, publications = false) => `${root}${slug}${publications ? "/publicaciones" : ""}/?lang=${lang}`;
   document.querySelectorAll(".section-navigation").forEach(nav => {
     [...nav.querySelectorAll("button")].forEach((button, index) => button.addEventListener("click", () => {
-      const target = siteRoute === "global" ? document.getElementById(navIds.global[index]) : document.querySelector(localNavTargets[index]);
+      const target = siteRoute === "global" || siteRoute === "honduras"
+        ? document.getElementById(navIds[siteRoute][index])
+        : document.querySelector(localNavTargets[index]);
       target?.scrollIntoView({ behavior: "smooth" });
     }));
   });
@@ -191,7 +194,7 @@
   document.querySelectorAll(".global-return").forEach(button => button.addEventListener("click", () => location.href = pageUrl("global", locale, false)));
   document.querySelectorAll("footer nav button").forEach(button => {
     const label = button.textContent.trim().toLowerCase();
-    const slug = label.includes("global") ? "global" : label.includes("salvador") ? "el-salvador" : label.includes("méxico") || label.includes("mexico") || label.includes("mexique") ? "mexico" : null;
+    const slug = label.includes("global") ? "global" : label.includes("salvador") ? "el-salvador" : label === "honduras" ? "honduras" : label.includes("méxico") || label.includes("mexico") || label.includes("mexique") ? "mexico" : null;
     if (slug) button.addEventListener("click", () => location.href = pageUrl(slug, locale, false));
   });
   document.querySelectorAll("section[data-enabled='false'], footer[data-enabled='false']").forEach(element => element.hidden = true);
@@ -262,6 +265,10 @@
     const cardName = card.querySelector("strong");
     const cardStatus = card.querySelector("span");
     const visitButton = card.querySelector("button");
+    const contact = document.createElement("address");
+    contact.className = "map-card-contact";
+    card.insertBefore(contact, visitButton);
+    const partnerLabel = localize({es:"Socio principal",en:"Lead partner",pt:"Sócio principal",fr:"Associé principal"});
     const focus = stage.querySelector(".map-focus-cinematic");
     const connections = stage.querySelector(".map-connections");
     const globalButton = canvas.querySelector(".global-map-button");
@@ -310,6 +317,26 @@
       if (focus) { focus.style.left=`${x}%`; focus.style.top=`${y}%`; }
       cardName.textContent = country.name[locale] || country.name.en;
       cardStatus.textContent = country.status === "active" ? actions.active : actions.planned;
+      const details = country.contact;
+      contact.hidden = !details;
+      contact.replaceChildren();
+      if (details) {
+        const addContactLine = (text, href) => {
+          const line = document.createElement(href ? "a" : "span");
+          line.textContent = text;
+          if (href) line.href = href;
+          contact.appendChild(line);
+        };
+        if (details.partner) addContactLine(`${partnerLabel}: ${details.partner}`);
+        for (const email of [details.email, ...(details.additionalEmails || [])].filter(Boolean)) {
+          addContactLine(email, `mailto:${email}`);
+        }
+        for (const phone of details.phones || []) {
+          const prefix = country.id === "dominican-republic" ? "+1" : "";
+          addContactLine(phone, `tel:${prefix}${phone.replace(/[^+\d]/g, "")}`);
+        }
+        if (details.address) addContactLine(details.address);
+      }
       visitButton.textContent = `${country.status === "active" ? actions.visit : actions.status} ↗`;
       visitButton.disabled = false;
       globalButton.firstChild.textContent = actions.global || globalButton.firstChild.textContent;

@@ -47,6 +47,21 @@
       ],
       "contentFile": "countries/salvador.json",
       "defaultLocale": "es"
+    },
+    {
+      "id": "honduras",
+      "name": "Honduras",
+      "domain": null,
+      "developmentPort": "4324",
+      "enabled": true,
+      "locales": [
+        "es",
+        "en",
+        "pt",
+        "fr"
+      ],
+      "contentFile": "countries/honduras.json",
+      "defaultLocale": "es"
     }
   ]
 }

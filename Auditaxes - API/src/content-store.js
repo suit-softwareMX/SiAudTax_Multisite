@@ -9,6 +9,7 @@ const pageFiles = Object.freeze({
   global: "global.json",
   mexico: path.join("countries", "mexico.json"),
   salvador: path.join("countries", "salvador.json"),
+  honduras: path.join("countries", "honduras.json"),
 });
 
 function assertFieldLimits(value, previous, fieldPath = []) {
